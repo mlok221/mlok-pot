@@ -1,0 +1,5 @@
+discord.py
+Flask
+PyNaCl
+discord.py[voice]
+davey
